@@ -1,0 +1,21 @@
+asset_id,asset_name,asset_type,criticality,location,classical_risk,ml_risk,seasonal_adjustment,final_risk,risk_level,network_centrality,cluster,is_anomaly,anomaly_score
+DC-01,Domain Controller Primary,domain_controller,0.98,DataCenter-A,0.487,0.569,1.15,0.598,Medium,0.21228070175438596,3,False,0.07632808597556962
+DC-02,Domain Controller Backup,domain_controller,0.95,DataCenter-B,0.44,0.526,1.15,0.546,Medium,0.16085526315789472,3,False,0.0987108354060699
+DB-01,Production Database,database_server,0.99,DataCenter-A,0.523,0.574,1.15,0.625,High,0.24697159565580618,3,False,0.03880825315476866
+DB-02,Analytics Database,database_server,0.85,DataCenter-A,0.449,0.495,1.15,0.537,Medium,0.16710526315789473,1,False,0.09206518961153365
+DB-03,Backup Database,database_server,0.8,DataCenter-B,0.394,0.387,1.15,0.45,Medium,0.13690629011553274,1,False,0.08551765611757178
+WEB-01,Corporate Website,web_server,0.92,DMZ,0.587,0.49,1.15,0.63,High,0.11632401315789473,3,False,0.041682922778595366
+WEB-02,Customer Portal,web_server,0.94,DMZ,0.599,0.651,1.15,0.713,High,0.18360745614035087,3,False,0.014053981240312208
+WEB-03,Internal Wiki,web_server,0.65,Internal,0.262,0.276,1.15,0.308,Low,0.13690629011553274,0,False,0.05577752244914125
+MAIL-01,Exchange Server,mail_server,0.88,DataCenter-A,0.437,0.41,1.15,0.49,Medium,0.16085526315789472,1,False,0.1099033370532142
+FILE-01,Corporate File Server,file_server,0.82,DataCenter-A,0.407,0.412,1.15,0.471,Medium,0.16085526315789472,1,False,0.09767853659573061
+FILE-02,HR Documents Server,file_server,0.78,Internal,0.31,0.299,1.15,0.351,Low,0.13690629011553274,1,False,0.055384028135575525
+FW-01,Main Firewall,firewall,0.97,Perimeter,0.619,0.558,1.15,0.684,High,0.17851772287862513,3,False,0.051610378758057296
+FW-02,Internal Firewall,firewall,0.9,Internal,0.383,0.429,1.15,0.462,Medium,0.21805555555555556,1,False,0.06699872927809791
+SW-01,Core Switch,switch,0.93,DataCenter-A,0.495,0.424,1.15,0.537,Medium,0.8585685227561657,2,True,-0.0627247337318988
+WS-IT-01,IT Admin Workstation,workstation,0.75,Office,0.258,0.211,1.15,0.275,Low,0.13690629011553274,0,False,0.08664812816348927
+WS-FIN-01,Finance Workstation,workstation,0.72,Office,0.248,0.198,1.15,0.262,Low,0.13690629011553274,0,False,0.08775351236504836
+WS-DEV-01,Developer Workstation,workstation,0.68,Office,0.234,0.2,1.15,0.253,Low,0.13690629011553274,0,False,0.06567806157349654
+IOT-01,Security Cameras System,iot_device,0.55,Building,0.154,0.164,1.15,0.181,Minimal,0.13690629011553274,0,False,0.0015380938416578172
+IOT-02,HVAC Control System,iot_device,0.45,Building,0.126,0.144,1.15,0.153,Minimal,0.13690629011553274,0,True,-0.008715865102727482
+PRINT-01,Network Printer Pool,printer,0.35,Office,0.122,0.129,1.15,0.144,Minimal,0.13690629011553274,0,True,-0.07169971080448112
